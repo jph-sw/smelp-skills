@@ -42,7 +42,7 @@ For an item with no linked PR at all, look for unlinked work: `git log origin/<d
 
 "Nothing says more work remains" means reading the description and comments, not just matching a key. An item whose PR or comment says "part 1", "follow-up needed", or whose `Done when` line names something the PR's scope leaves out stays where it is, and goes in the report.
 
-**Epics** are decided by their sub-items, not by PRs. Their sub-items are the items whose `parent` is the epic, plus anything on the epic's `## Sub-items` checklist. Decide every sub-item first, then the epic:
+**Epics** are decided by their sub-items, not by PRs. Their sub-items are the epic's `subItems` from `get_work_item` (where your smelp version returns them), plus any item whose `parent` is the epic and anything on the epic's `## Sub-items` checklist. Decide every sub-item first, then the epic:
 
 | Sub-items after this sync | Epic |
 | --- | --- |
