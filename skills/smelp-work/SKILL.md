@@ -33,7 +33,7 @@ The ticket's `Done when` line is the acceptance check. Your first message restat
 | `bug` | Reproduce it first, ideally as a failing test. Find the cause, not just the symptom. Fix the smallest thing that removes the cause. |
 | `story` | Trace how similar features are built in the codebase and follow that pattern. Build the smallest version that meets `Done when`. |
 | `task` | Refactors change structure only, with behavior pinned by tests before and after. Tooling, tests and docs follow the repo's existing conventions. |
-| `epic` | Don't implement it whole. Pick the first open sub-item (its sub-items, or its `## Sub-items` checklist), or ask if the order isn't clear, and work that key instead. If it has none yet, file them with smelp-ticket's "Epics and sub-items" and ask which to start. Move the epic to `started` when its first sub-item starts. |
+| `epic` | Don't implement it whole. Pick the first open sub-item (its `subItems` from `get_work_item`, or its `## Sub-items` checklist), or ask if the order isn't clear, and work that key instead. If it has none yet, file them with smelp-ticket's "Epics and sub-items" and ask which to start. Move the epic to `started` when its first sub-item starts. |
 
 If the work turns out to need more than one PR, don't stretch a single PR over it. Turn the item's remaining parts into sub-items, through smelp-ticket. A ticket that is really an epic can have its type changed to `epic` with `update_work_item`. Comment on the item with what you split off, then finish only your part.
 
